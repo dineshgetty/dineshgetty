@@ -148,6 +148,7 @@ Seeking opportunities in Mumbai-based HFT firms and quantitative trading teams w
 
 # Connect With Me
 
-- GitHub: https://github.com/dineshgetty
-- LinkedIn: https://linkedin.com/in/dineshgetty
+
+- [GitHub](https://github.com/dineshgetty)
+- [LinkedIn](https://www.linkedin.com/in/dinesh-getty-a3b509213/)
 - Email: dineshgetty2000@gmail.com
